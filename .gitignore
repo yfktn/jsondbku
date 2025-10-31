@@ -1,0 +1,14 @@
+vendor/
+#node_modules/
+#storage/
+#build/
+#dist/
+.env
+
+# File log dan cache
+*.log
+*.cache
+
+# File sistem
+.DS_Store
+Thumbs.db
